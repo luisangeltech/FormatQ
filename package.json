@@ -1,17 +1,22 @@
 {
-  "name": "formatq",
-  "version": "1.0.0",
-  "description": "Elimina el código basura y agrega tabulacion al contenido de los componentes Intelisis ",
-  "main": "formatQ.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "author": "Luis Angel Peña",
-  "license": "ISC",
   "dependencies": {
-    "chardet": "^0.7.0",
-    "fs": "0.0.1-security",
-    "iconv-lite": "^0.4.24",
-    "path": "^0.12.7"
-  }
+    "iconv-lite": "^0.5.2",
+    "ramda": "^0.26.1",
+    "chardet": "^0.8.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "formatear:intelisis": "node src/FormateadorIntelisis/index.js",
+    "start": "node src/FormateadorIntelisis/index.js",
+    "verify": "npm test"
+  },
+  "version": "2.0.0",
+  "description": "Normaliza componentes Intelisis y guarda el resultado por separado.",
+  "author": "Luis Angel Peña",
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "ISC",
+  "main": "src/FormateadorIntelisis/index.js",
+  "name": "intelisis-formateador"
 }

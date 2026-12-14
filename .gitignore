@@ -1,3 +1,4 @@
 /node_modules/
 /Utilerias/
-/Testing/
+/Testing/src/**/output/
+src/**/output/

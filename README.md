@@ -1,27 +1,35 @@
 # Formateador Intelisis
 
-Normaliza la indentacion de componentes Intelisis y guarda resultados aparte.
+Normaliza componentes Intelisis y guarda el resultado por separado.
 
-## Estado e historia
+## Requisitos
 
-Este repositorio conserva el código y el historial originales de **FormatQ**. Para consultar la versión consolidada, mantenida y lista para ejecutar, visita la [edición actual de Formateador Intelisis](https://github.com/luisangeltech/HerramientasIntelisis/tree/master/FormateadorIntelisis).
+- Node.js 18 o posterior.
+- npm.
 
-La colección mantiene la historia de esta herramienta separada de las demás y evita reescribir sus commits antiguos.
-
-## Ejecutar la versión actual
-
-Clona la colección general y sigue las instrucciones de su guía:
+## Instalación y uso
 
 ```bash
-git clone https://github.com/luisangeltech/HerramientasIntelisis.git
-cd HerramientasIntelisis
+git clone https://github.com/luisangeltech/FormatQ.git
+cd FormatQ
 npm install
-npm run formatear:intelisis
+npm start
 ```
 
-La guía de la [colección completa](https://github.com/luisangeltech/HerramientasIntelisis#readme) documenta entradas, resultados y las demás herramientas. Los archivos de Testing/ se conservan como entradas; cada resultado se escribe en output/.
+También puedes ejecutar el comando con su nombre descriptivo:
 
-## Repositorio histórico
+`npm run formatear:intelisis`
 
-- [Código e historial de FormatQ](https://github.com/luisangeltech/FormatQ)
-- [Versión actual ejecutable en HerramientasIntelisis](https://github.com/luisangeltech/HerramientasIntelisis/tree/master/FormateadorIntelisis)
+Los archivos de entrada se encuentran en `src/FormateadorIntelisis/Testing/`. Los resultados se escriben en `src/FormateadorIntelisis/output/`; las entradas no se sobrescriben.
+
+## Pruebas
+
+```bash
+npm test
+```
+
+Las pruebas usan archivos temporales y verifican que los ejemplos de entrada permanezcan intactos.
+
+## Historia
+
+Este repositorio conserva la historia original de **FormatQ** y ahora incluye una versión ejecutable autónoma. Esta herramienta también forma parte de la [colección HerramientasIntelisis](https://github.com/luisangeltech/HerramientasIntelisis/tree/master/FormateadorIntelisis).
