@@ -1,22 +1,27 @@
-# FormatQ
-Agrega un formato al código intelisis
+# Formateador Intelisis
 
-Descargar las utilerias en mis repositorios
+Normaliza la indentacion de componentes Intelisis y guarda resultados aparte.
 
-    git clone https://github.com/Craken420/Utilerias.git
+## Estado e historia
 
-Instalar las dependencias
+Este repositorio conserva el código y el historial originales de **FormatQ**. Para consultar la versión consolidada, mantenida y lista para ejecutar, visita la [edición actual de Formateador Intelisis](https://github.com/luisangeltech/HerramientasIntelisis/tree/master/FormateadorIntelisis).
 
-    npm i
+La colección mantiene la historia de esta herramienta separada de las demás y evita reescribir sus commits antiguos.
 
-Cambiar a la rama formatQ en el repositorio Utilerias
+## Ejecutar la versión actual
 
-    git checkout formatQ
-    
-Crea la carpeta Testing
+Clona la colección general y sigue las instrucciones de su guía:
 
-    mkdir Testing
-   
-Correr herramienta
+```bash
+git clone https://github.com/luisangeltech/HerramientasIntelisis.git
+cd HerramientasIntelisis
+npm install
+npm run formatear:intelisis
+```
 
-    node formatQ
+La guía de la [colección completa](https://github.com/luisangeltech/HerramientasIntelisis#readme) documenta entradas, resultados y las demás herramientas. Los archivos de Testing/ se conservan como entradas; cada resultado se escribe en output/.
+
+## Repositorio histórico
+
+- [Código e historial de FormatQ](https://github.com/luisangeltech/FormatQ)
+- [Versión actual ejecutable en HerramientasIntelisis](https://github.com/luisangeltech/HerramientasIntelisis/tree/master/FormateadorIntelisis)
