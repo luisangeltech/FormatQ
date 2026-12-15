@@ -2,6 +2,14 @@
 
 Normaliza componentes Intelisis y guarda el resultado por separado.
 
+## Tecnologías relevantes
+
+- **Node.js `>=18`** (CommonJS, `node:fs`, `node:path`) y runner nativo **`node --test`**
+- **JavaScript**
+- **Ramda `^0.26.1`**
+- **iconv-lite `^0.5.2`** y **chardet `^0.8.0`** (detección y preservación de codificación)
+- **Expresiones regulares** para normalización e indentación de bloques Intelisis
+
 ## Requisitos
 
 - Node.js 18 o posterior.
